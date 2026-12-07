@@ -1,0 +1,4 @@
+# app-ads.txt de Taller Atma
+# Cuando tengas tu cuenta de AdMob, reemplaza pub-XXXXXXXXXXXXXXXX por tu ID de editor
+# y borra el signo # del inicio de la linea siguiente:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
