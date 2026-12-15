@@ -1,3 +1,4 @@
+google.com, pub-9616752782130568, DIRECT, f08c47fec0942fa0
 #Google 17-11-2026#
 ownerdomain=wortise.com
 
