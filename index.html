@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilos.css?v=2">
+<link rel="stylesheet" href="estilos.css?v=3">
 </head>
 <body>
 
@@ -36,11 +36,14 @@
 
 <main>
   <section class="hero">
+    <picture class="hero-imagen">
+      <source media="(max-width:820px)" srcset="portada-taller-movil.webp" width="979" height="900">
+      <img src="portada-taller.webp" width="2048" height="1152" alt="Busto de androide en bronce con circuitos verdes sobre la mesa de un taller, junto a herramientas y un teléfono" fetchpriority="high">
+    </picture>
     <div class="contenedor">
-      <div>
-        <p class="antetitulo">TALLER</p>
-        <h1>ATMA</h1>
-        <p class="lead">Apps para Android hechas en Chile con dedicación, tecnología e inteligencia artificial. Herramientas útiles, cuidadas en cada detalle y pensadas para acompañar el día a día.</p>
+      <div class="hero-texto">
+        <h1>Apps con alma, hechas en Chile</h1>
+        <p class="lead">En Taller Atma creamos apps gratuitas para Android: para seguir los sismos del Pacífico, aprender jugando y cuidar tu bienestar.</p>
         <div class="botones">
           <a class="boton boton-primario" href="#apps">Conoce nuestras apps</a>
           <a class="boton boton-secundario" href="mailto:talleratma@gmail.com">Escríbenos</a>
@@ -54,7 +57,6 @@
           <a href="#unita-y-dieci"><img src="app-unita-y-dieci.webp" width="56" height="56" alt="Unita y Dieci"></a>
         </div>
       </div>
-      <img class="emblema" src="taller-atma-emblema.webp" width="640" height="640" alt="Emblema de Taller Atma: rostro de androide de bronce de perfil, con los ojos cerrados, circuitos verdes y una luz en la frente, sobre una flor de la vida">
     </div>
   </section>
 
