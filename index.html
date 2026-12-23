@@ -1,219 +1,139 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Taller Atma · Apps con alma</title>
-<meta name="description" content="Taller Atma es un desarrollador independiente de Chile que crea apps para Android: SismoPacífico, Unita, Brisa, Ciclia, Vocalitas y Unita y Dieci.">
-<meta property="og:title" content="Taller Atma · Apps con alma">
-<meta property="og:description" content="Apps para Android desarrolladas en Chile: SismoPacífico, Unita, Brisa, Ciclia, Vocalitas y Unita y Dieci.">
+<title>Taller Atma · Si lo necesitas, estamos contigo</title>
+<meta name="description" content="Taller Atma crea apps sencillas y gratuitas para Android que responden a necesidades reales: SismoPacífico, Unita, Unita y Dieci, Vocalitas, Brisa y Ciclia.">
+<meta property="og:title" content="Taller Atma · Si lo necesitas, estamos contigo">
+<meta property="og:description" content="Apps sencillas y gratuitas para Android: sismos, primeros números, vocales, ciclo y menopausia.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CL">
-<meta property="og:image" content="https://talleratma.github.io/compartir.jpg">
+<meta property="og:url" content="https://talleratma.github.io/">
+<meta property="og:image" content="https://talleratma.github.io/compartir.jpg?v=2">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Taller Atma: apps con alma, hechas en Chile. Busto de androide en bronce en un taller">
+<meta property="og:image:alt" content="Taller Atma: si lo necesitas, estamos contigo. Busto de androide en bronce en un taller">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:url" content="https://talleratma.github.io/">
-<meta name="theme-color" content="#24170F">
+<meta name="theme-color" content="#F5F8E9">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" href="favicon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilos.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Cinzel:wght@800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sitio.css">
 </head>
 <body>
+<header class="cab"><div class="ancho">
+  <a class="marca" href="#inicio"><img src="img/taller-atma-icono.webp" alt="" width="44" height="44"><span>Taller Atma</span></a>
+  <nav aria-label="Principal"><a href="#apps">Apps</a><a href="#familias">Para familias</a><a href="#taller">El taller</a><a href="#contacto">Contacto</a></nav>
+</div></header>
 
-<header class="cabecera">
-  <div class="contenedor">
-    <a class="marca" href="./">
-      <img src="taller-atma-icono.webp" alt="" width="40" height="40">
-      <div><small>TALLER</small><span>ATMA</span></div>
-    </a>
-    <nav class="nav" aria-label="Principal">
-      <a href="#apps">Apps</a>
-      <a href="#taller">El taller</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
+<main id="inicio">
+<section class="hero"><div class="ancho">
+  <div class="hero-t">
+    <h1 id="eslogan"><span>Si lo necesitas,</span> <span>estamos contigo.</span></h1>
+    <p>En <strong>Taller Atma</strong> partimos de una necesidad real: estar atento a los sismos, enseñar a contar, conocer tu ciclo o pasar acompañada una nueva etapa. Para cada una hacemos una app sencilla y gratuita para Android.</p>
+    <div class="fila"><a class="btn" href="#apps">Busca lo que necesitas</a><a class="btn claro" href="#contacto">Cuéntanos qué te falta</a></div>
+    <p class="nota">Muy pronto en Google Play</p>
   </div>
-</header>
+  <div class="escena">
+    <div class="tel t1"><img src="img/brisa-inicio.webp" alt="Brisa: pantalla de inicio con la etapa estimada" width="560" height="1149"></div>
+    <div class="tel t3"><img src="img/dieci-mapa.webp" alt="Unita y Dieci: mapa con los números del 11 al 20" width="560" height="1149"></div>
+    <div class="tel t2"><img src="img/sismo-mapa.webp" alt="SismoPacífico: globo del Cinturón de Fuego con ciudades y magnitudes" width="560" height="1149"></div>
+    <img class="per p1" src="img/p-unita.webp" alt="Unita, la luciérnaga"><img class="per p2" src="img/p-dieci.webp" alt="Dieci, el amigo de Unita"><img class="per p3" src="img/p-a.webp" alt="Abeja, de Vocalitas">
+  </div>
+</div></section>
 
-<main>
-  <section class="hero">
-    <picture class="hero-imagen">
-      <source media="(max-width:820px)" srcset="portada-taller-movil.webp" width="979" height="900">
-      <img src="portada-taller.webp" width="2048" height="1152" alt="Busto de androide en bronce con circuitos verdes sobre la mesa de un taller, junto a herramientas y un teléfono" fetchpriority="high">
-    </picture>
-    <div class="contenedor">
-      <div class="hero-texto">
-        <h1>Apps con alma, hechas en Chile</h1>
-        <p class="lead">En Taller Atma creamos apps gratuitas para Android: para seguir los sismos del Pacífico, aprender jugando y cuidar tu bienestar.</p>
-        <div class="botones">
-          <a class="boton boton-primario" href="#apps">Conoce nuestras apps</a>
-          <a class="boton boton-secundario" href="mailto:talleratma@gmail.com">Escríbenos</a>
-        </div>
-        <div class="vitrina" aria-label="Nuestras apps">
-          <a href="#sismopacifico"><img src="app-sismopacifico.webp" width="56" height="56" alt="SismoPacífico"></a>
-          <a href="#unita"><img src="app-unita.webp" width="56" height="56" alt="Unita"></a>
-          <a href="#brisa"><img src="app-brisa.webp" width="56" height="56" alt="Brisa"></a>
-          <a href="#ciclia"><img src="app-ciclia.webp" width="56" height="56" alt="Ciclia"></a>
-          <a href="#vocalitas"><img src="app-vocalitas.webp" width="56" height="56" alt="Vocalitas"></a>
-          <a href="#unita-y-dieci"><img src="app-unita-y-dieci.webp" width="56" height="56" alt="Unita y Dieci"></a>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="ancho" id="apps"><div class="busca">
+  <h2>¿Qué necesitas hoy?</h2>
+  <ul>
+    <li><a href="#sismopacifico"><img src="img/app-sismopacifico.webp" alt=""><span><b>Estar atento a los sismos</b>SismoPacífico</span></a></li>
+    <li><a href="#unita"><img src="img/app-unita.webp" alt=""><span><b>Que aprenda a contar</b>Unita, de 3 a 5 años</span></a></li>
+    <li><a href="#unita-y-dieci"><img src="img/app-unita-y-dieci.webp" alt=""><span><b>Que cuente hasta 20</b>Unita y Dieci, desde 6 años</span></a></li>
+    <li><a href="#vocalitas"><img src="img/app-vocalitas.webp" alt=""><span><b>Que conozca las vocales</b>Vocalitas, de 3 a 5 años</span></a></li>
+    <li><a href="#brisa"><img src="img/app-brisa.webp" alt=""><span><b>Pasar acompañada la menopausia</b>Brisa</span></a></li>
+    <li><a href="#ciclia"><img src="img/app-ciclia.webp" alt=""><span><b>Conocer mi ciclo</b>Ciclia</span></a></li>
+  </ul>
+</div></section>
 
-  <section id="apps">
-    <div class="contenedor">
-      <h2>Nuestras apps</h2>
-      <p class="subtitulo">Cinco apps listas, en su última etapa antes del lanzamiento, y una más en desarrollo. Todas serán gratis para Android.</p>
+<div class="ancho paneles">
+<article class="panel sismo" id="sismopacifico">
+  <div class="txt"><img class="ico" src="img/app-sismopacifico.webp" alt=""><span class="est">En prueba en Google Play</span>
+    <h2>SismoPacífico</h2><p class="lema">Mira cómo viene la semana en tu ciudad, en todo el Cinturón de Fuego del Pacífico.</p>
+    <ul class="ok"><li>Probabilidad estadística de sismos para los próximos 7 días</li><li>Datos del catálogo público del USGS, siempre al día</li><li>Alertas para tus zonas y un widget en la pantalla de inicio</li></ul>
+    <p class="aviso">Es un estudio estadístico experimental basado en migración sísmica, sin respaldo científico. No es un pronóstico oficial ni reemplaza a los organismos de emergencia de tu país.</p>
+    <a class="priv" href="sismopacifico.html">Política de privacidad</a></div>
+  <div class="duo"><div class="tel"><img loading="lazy" src="img/sismo-inicio.webp" alt="Pantalla de inicio con buscador de ciudades y destacados de la semana" width="560" height="1149"></div><div class="tel"><img loading="lazy" src="img/sismo-mapa.webp" alt="Mapa en forma de globo con las ciudades del Pacífico" width="560" height="1149"></div></div>
+</article>
 
-      <h3 class="grupo">Listas para el lanzamiento</h3>
-      <p class="grupo-nota">Están terminadas y pasan por las pruebas y revisiones de Google Play. Aún no se pueden descargar.</p>
-      <div class="destacadas">
-        <article id="sismopacifico" class="app destacada">
-          <div class="app-cabecera">
-            <img class="app-icono" src="app-sismopacifico.webp" width="384" height="384" alt="Ícono de SismoPacífico: globo terrestre con el Cinturón de Fuego iluminado y una onda sísmica" loading="lazy">
-            <div>
-              <h3>SismoPacífico</h3>
-              <p class="lema">Estadística sísmica del Cinturón de Fuego</p>
-            </div>
-          </div>
-          <div class="etiquetas"><span class="etiqueta">En prueba en Google Play</span></div>
-          <p>Muestra en un mapa del Cinturón de Fuego del Pacífico puntos con la probabilidad estadística de sismos en los próximos 7 días, además de una proyección de largo plazo para sismos de magnitud 7 o mayor a 10 meses.</p>
-          <ul>
-            <li>Datos actualizados automáticamente desde el catálogo público del USGS.</li>
-            <li>Ficha de estadísticas con el nivel de acierto del modelo.</li>
-            <li>Widget para la pantalla de inicio con tus zonas de alerta, los destacados de la semana y la proyección M7+.</li>
-            <li>Sismos de ambos lados del Pacífico: América, Asia y Oceanía.</li>
-          </ul>
-          <p class="aviso">SismoPacífico es un estudio estadístico experimental basado en migración sísmica, sin respaldo científico. No es un pronóstico oficial ni reemplaza la información de los organismos de emergencia de tu país.</p>
-          <div class="enlaces"><a href="sismopacifico.html">Política de privacidad</a></div>
-        </article>
+<section class="fam" id="familias">
+  <h2>Para aprender jugando</h2>
+  <p>Tres apps con los mismos amigos, una para cada momento. Sin crear cuentas y con una zona para mamás y papás.</p>
+</section>
 
-        <article id="unita" class="app destacada">
-          <div class="app-cabecera">
-            <img class="app-icono" src="app-unita.webp" width="384" height="384" alt="Ícono de Unita: luciérnaga sonriente abrazando un número 1 morado" loading="lazy">
-            <div>
-              <h3>Unita</h3>
-              <p class="lema">1 a 1 aprendo a contar</p>
-            </div>
-          </div>
-          <div class="etiquetas"><span class="etiqueta">En prueba en Google Play</span><span class="etiqueta bronce">Para niños de 3 a 5 años</span></div>
-          <p>Una luciérnaga llamada Unita acompaña a los más pequeños a contar del 1 al 10, con juegos llenos de color y una voz alegre en español latinoamericano.</p>
-          <ul>
-            <li>Basada en el Método Singapur: concreto, pictórico y abstracto.</li>
-            <li>Actividades cortas que mantienen la atención de los niños.</li>
-            <li>Continúa con <a href="#unita-y-dieci">Unita y Dieci</a>, la app para contar del 11 al 20.</li>
-          </ul>
-          <div class="enlaces"><a href="unita.html">Política de privacidad</a></div>
-        </article>
-      </div>
+<article class="panel unita" id="unita">
+  <div class="txt"><img class="ico" src="img/app-unita.webp" alt=""><span class="est">En prueba en Google Play</span><span class="est edad">3 a 5 años</span>
+    <h2>Unita</h2><p class="lema">Una luciérnaga que acompaña los primeros números, uno a uno, del 1 al 10.</p>
+    <ul class="ok"><li>Método Singapur: tocar, mirar y escribir cada número</li><li>Actividades cortas, con una voz alegre que guía</li><li>Tres mundos: el bosque, el lago y la montaña</li></ul>
+    <a class="priv" href="unita.html">Política de privacidad</a></div>
+  <div class="duo"><div class="tel"><img loading="lazy" src="img/unita-mapa.webp" alt="Mapa de Unita con los números del 1 al 10" width="560" height="1149"></div><div class="tel"><img loading="lazy" src="img/unita-peces.webp" alt="Actividad para contar seis peces" width="560" height="1149"></div><img class="per" src="img/p-unita.webp" alt=""></div>
+</article>
 
-      <div class="otras tres">
-        <article id="brisa" class="app">
-          <div class="app-cabecera">
-            <img class="app-icono" src="app-brisa.webp" width="384" height="384" alt="Ícono de Brisa: flor en tonos pastel con pétalos llevados por la brisa" loading="lazy">
-            <div>
-              <h3>Brisa</h3>
-              <p class="lema">Te acompaña en la menopausia</p>
-            </div>
-          </div>
-          <div class="etiquetas"><span class="etiqueta">En prueba en Google Play</span></div>
-          <p>Una compañera de bienestar para la llegada de la menopausia: registra cómo te sientes cada día, mira tu evolución y recibe recomendaciones de autocuidado. Lo que registras se guarda solo en tu teléfono. No reemplaza la consulta con tu médico.</p>
-          <div class="enlaces"><a href="brisa/privacidad.html">Política de privacidad</a></div>
-        </article>
+<article class="panel dieci inv" id="unita-y-dieci">
+  <div class="txt"><img class="ico" src="img/app-unita-y-dieci.webp" alt=""><span class="est">En revisión de Google Play</span><span class="est edad">Desde 6 años</span>
+    <h2>Unita y Dieci</h2><p class="lema">Dieci siempre lleva diez luces. Con él, los números del 11 al 20 se entienden de verdad.</p>
+    <ul class="ok"><li>Cada número es una decena y algo más: 10 + 5 son 15</li><li>Cuatro mundos, de Las Nubes a Las Estrellas</li><li>Retos de sumas y restas hasta 20</li></ul>
+    <a class="priv" href="unita-y-dieci.html">Política de privacidad</a></div>
+  <div class="duo"><div class="tel"><img loading="lazy" src="img/dieci-mapa.webp" alt="Mapa de cuatro mundos con los números del 11 al 20" width="560" height="1149"></div><div class="tel"><img loading="lazy" src="img/dieci-arma.webp" alt="Actividad para armar un número con diez luces y algunas más" width="560" height="1149"></div><img class="per" src="img/p-dieci.webp" alt=""></div>
+</article>
 
-        <article id="ciclia" class="app">
-          <div class="app-cabecera">
-            <img class="app-icono" src="app-ciclia.webp" width="384" height="384" alt="Ícono de Ciclia: anillo de perlas rosadas con una gota y una pequeña flor" loading="lazy">
-            <div>
-              <h3>Ciclia</h3>
-              <p class="lema">Tu ciclo, en tus manos</p>
-            </div>
-          </div>
-          <div class="etiquetas"><span class="etiqueta bronce">En revisión de Google Play</span></div>
-          <p>Registro del ciclo menstrual mes a mes, con calendario, síntomas y estimaciones de los próximos periodos, en una interfaz suave en tonos palo rosa. Tus datos se guardan solo en tu teléfono.</p>
-          <div class="enlaces"><a href="ciclia/privacidad.html">Política de privacidad</a></div>
-        </article>
+<article class="panel voca" id="vocalitas">
+  <div class="txt"><img class="ico" src="img/app-vocalitas.webp" alt=""><span class="est">En prueba en Google Play</span><span class="est edad">3 a 5 años</span>
+    <h2>Vocalitas</h2><p class="lema">Cinco amigos con forma de letra enseñan a escuchar, reconocer y trazar las vocales.</p>
+    <ul class="ok"><li>Primero el sonido, después la letra y el trazo</li><li>Repasos en el momento justo para no olvidar</li><li>Una misión en casa al terminar cada vocal</li></ul>
+    <a class="priv" href="vocalitas.html">Política de privacidad</a></div>
+  <div class="duo"><div class="tel"><img loading="lazy" src="img/voca-mapa.webp" alt="Aldea de las vocales con cinco casas" width="560" height="1149"></div><div class="tel"><img loading="lazy" src="img/voca-juego.webp" alt="Actividad: cuál empieza con a" width="560" height="1149"></div></div>
+  <div class="coro"><img src="img/p-a.webp" alt="Abeja"><img src="img/p-e.webp" alt="Elefante"><img src="img/p-i.webp" alt="Iguana"><img src="img/p-o.webp" alt="Oso"><img src="img/p-u.webp" alt="Uva"></div>
+</article>
 
-        <article id="vocalitas" class="app">
-          <div class="app-cabecera">
-            <img class="app-icono" src="app-vocalitas.webp" width="384" height="384" alt="Ícono de Vocalitas: abeja sonriente con forma de letra a" loading="lazy">
-            <div>
-              <h3>Vocalitas</h3>
-              <p class="lema">aprendo a e i o u</p>
-            </div>
-          </div>
-          <div class="etiquetas"><span class="etiqueta bronce">En revisión de Google Play</span><span class="etiqueta bronce">Para niños de 3 a 5 años</span></div>
-          <p>Abeja, Elefante, Iguana, Oso y Uva tienen la forma de su vocal y acompañan a los niños a escucharla, reconocerla, trazarla y encontrarla en palabras, junto a Unita, la luciérnaga.</p>
-          <ul>
-            <li>Conciencia fonológica, trazado guiado y repaso espaciado.</li>
-            <li>Alineada con las Bases Curriculares de Educación Parvularia de Chile.</li>
-            <li>Una «misión en casa» al final de cada vocal para jugar en familia.</li>
-          </ul>
-          <div class="enlaces"><a href="vocalitas.html">Política de privacidad</a></div>
-        </article>
-      </div>
+<section class="fam"><h2>Para cuidarte y conocerte</h2><p>Lo que registras en Brisa y Ciclia se guarda solo en tu teléfono.</p></section>
 
-      <h3 class="grupo">En desarrollo</h3>
-      <p class="grupo-nota">Lo que estamos construyendo ahora en el taller.</p>
-      <div class="en-desarrollo">
-        <article id="unita-y-dieci" class="app">
-          <div class="app-cabecera">
-            <img class="app-icono" src="app-unita-y-dieci.webp" width="384" height="384" alt="Unita, la luciérnaga, junto a Dieci, su amigo verde azulado con bufanda coral y diez luces, bajo un cielo estrellado" loading="lazy">
-            <div>
-              <h3>Unita y Dieci</h3>
-              <p class="lema">Cuento al 20</p>
-            </div>
-          </div>
-          <div class="etiquetas"><span class="etiqueta bronce">En desarrollo</span><span class="etiqueta bronce">Para niños de 6 años y más</span></div>
-          <p>La continuación de Unita. Dieci siempre lleva diez luces consigo y, junto a Unita, ayuda a descubrir que los números del 11 al 20 son una decena y algo más.</p>
-          <ul>
-            <li>Basada en el Método Singapur: concreto, pictórico y abstracto.</li>
-            <li>Cuatro mundos: Las Nubes, El Arcoíris, La Luna y Las Estrellas.</li>
-            <li>Retos de cálculo hasta 20 para practicar lo aprendido.</li>
-          </ul>
-          <div class="enlaces"><a href="unita-y-dieci.html">Política de privacidad</a></div>
-        </article>
-      </div>
-    </div>
-  </section>
+<div class="par">
+<article class="panel alto brisa" id="brisa">
+  <div class="txt"><img class="ico" src="img/app-brisa.webp" alt=""><span class="est">En prueba en Google Play</span>
+    <h2>Brisa</h2><p class="lema">Te acompaña en la llegada de la menopausia.</p>
+    <ul class="ok"><li>Registra cómo te sientes cada día</li><li>Mira tu evolución y recibe ideas de autocuidado</li><li>Llega preparada a la conversación con tu médico</li></ul>
+    <a class="priv" href="brisa/privacidad.html">Política de privacidad</a></div>
+  <div class="duo"><div class="tel"><img loading="lazy" src="img/brisa-inicio.webp" alt="Inicio de Brisa" width="560" height="1149"></div><div class="tel"><img loading="lazy" src="img/brisa-bienestar.webp" alt="Sección Bienestar de Brisa" width="560" height="1149"></div></div>
+</article>
+<article class="panel alto ciclia" id="ciclia">
+  <div class="txt"><img class="ico" src="img/app-ciclia.webp" alt=""><span class="est">En revisión de Google Play</span>
+    <h2>Ciclia</h2><p class="lema">Tu ciclo, mes a mes, en tus manos.</p>
+    <ul class="ok"><li>Calendario con lo registrado y lo que viene</li><li>Aviso de los síntomas esperados</li><li>Recomendaciones para cada fase</li></ul>
+    <a class="priv" href="ciclia/privacidad.html">Política de privacidad</a></div>
+  <div class="duo"><div class="tel"><img loading="lazy" src="img/ciclia-inicio.webp" alt="Inicio de Ciclia con el anillo del ciclo" width="560" height="1149"></div><div class="tel"><img loading="lazy" src="img/ciclia-calendario.webp" alt="Calendario de Ciclia" width="560" height="1149"></div></div>
+</article>
+</div>
+<p class="nota centro">Las pantallas muestran datos de ejemplo.</p>
 
-  <section id="taller">
-    <div class="contenedor sobre">
-      <div>
-        <h2>El taller</h2>
-        <p>Taller Atma es un desarrollador independiente con base en Chile. <em>Atma</em> significa "alma" en sánscrito: queremos que cada app tenga una razón de ser y se sienta cercana, aunque esté hecha con circuitos.</p>
-        <p>Desarrollamos con apoyo de inteligencia artificial y cuidamos cada pantalla para que las apps sean claras, livianas y fáciles de usar.</p>
-      </div>
-      <div class="valores">
-        <div class="valor"><strong>Privacidad primero</strong><span>Pedimos solo los datos necesarios y, cuando se puede, los dejamos únicamente en tu teléfono.</span></div>
-        <div class="valor"><strong>Transparencia</strong><span>Decimos con claridad qué hace cada app y qué no hace.</span></div>
-        <div class="valor"><strong>Gratis para usar</strong><span>Nuestras apps se financian con publicidad para que cualquiera pueda usarlas.</span></div>
-      </div>
-    </div>
-  </section>
+<section class="taller" id="taller"><div class="txt">
+  <h2>Detrás de cada app hay un taller</h2>
+  <p><em>Atma</em> significa «alma» en sánscrito. Somos un taller independiente que hace cada app con dedicación y apoyo de inteligencia artificial, para que resuelva algo concreto y sea fácil de usar.</p>
+  <dl><div><dt>Privacidad primero</dt><dd>Pedimos solo lo necesario y, cuando se puede, queda en tu teléfono.</dd></div><div><dt>Transparencia</dt><dd>Decimos con claridad qué hace cada app y qué no hace.</dd></div><div><dt>Gratis para usar</dt><dd>Las apps se financian con publicidad.</dd></div></dl>
+</div></section>
 
-  <section id="contacto">
-    <div class="contenedor">
-      <h2>Contacto</h2>
-      <p class="subtitulo">¿Preguntas, sugerencias o problemas con alguna app? Escríbenos y te respondemos lo antes posible.</p>
-      <a class="boton boton-primario" href="mailto:talleratma@gmail.com">talleratma@gmail.com</a>
-    </div>
-  </section>
+<section class="idea" id="contacto"><div><h2>¿Qué necesitas que aún no existe?</h2><p>Cuéntanos una necesidad de tu día a día, una duda o un problema con alguna app. Las ideas para nuevas apps parten así.</p></div><a class="btn" href="mailto:talleratma@gmail.com">talleratma@gmail.com</a></section>
+</div>
 </main>
 
-<footer class="pie">
-  <div class="contenedor">
-    <span>© 2026 Taller Atma · Chile</span>
-    <span><a href="sismopacifico.html">Privacidad SismoPacífico</a> · <a href="unita.html">Privacidad Unita</a> · <a href="brisa/privacidad.html">Privacidad Brisa</a> · <a href="ciclia/privacidad.html">Privacidad Ciclia</a> · <a href="vocalitas.html">Privacidad Vocalitas</a> · <a href="unita-y-dieci.html">Privacidad Unita y Dieci</a></span>
-  </div>
-</footer>
+<footer><div class="ancho">
+  <div><span class="marca"><img src="img/taller-atma-icono.webp" alt="" width="44" height="44"><span>Taller Atma</span></span><p class="pie-eslogan">Si lo necesitas, estamos contigo.</p></div>
+  <nav aria-label="Apps"><b>Apps</b><a href="#sismopacifico">SismoPacífico</a><a href="#unita">Unita</a><a href="#unita-y-dieci">Unita y Dieci</a><a href="#vocalitas">Vocalitas</a><a href="#brisa">Brisa</a><a href="#ciclia">Ciclia</a></nav>
+  <nav aria-label="Privacidad"><b>Privacidad</b><a href="sismopacifico.html">SismoPacífico</a><a href="unita.html">Unita</a><a href="unita-y-dieci.html">Unita y Dieci</a><a href="vocalitas.html">Vocalitas</a><a href="brisa/privacidad.html">Brisa</a><a href="ciclia/privacidad.html">Ciclia</a></nav>
+</div><p class="ancho copia">© 2026 Taller Atma</p></footer>
 
 </body>
 </html>
