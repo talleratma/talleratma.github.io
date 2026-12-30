@@ -105,3 +105,5 @@ footer nav{display:grid;align-content:start}footer nav a{text-decoration:none;pa
 .tabla-scroll{overflow-x:auto;margin:16px 0}.hoja table{width:100%;border-collapse:collapse;font-size:15px}
 .hoja th,.hoja td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid #E8E2D6}.hoja th{background:var(--r);color:var(--e)}
 @media(max-width:600px){.titulo{flex-direction:column;align-items:flex-start;gap:16px;border-radius:30px;padding:26px 24px 72px}.titulo img{width:76px;height:76px;border-radius:18px}.hoja{margin:-46px 8px 0;padding:26px 20px 32px;border-radius:26px}.resumen{padding:20px;border-radius:20px}}
+
+.bajar{margin-top:26px}
